@@ -1,21 +1,41 @@
-MIT License
+Noncommercial License 1.0
 
 Copyright (c) 2026 Asri Akdeniz (asriakdeniz@gmail.com - www.asriakdeniz.com)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope and permissions
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The "Software" means the code and documentation provided under this license.
+Subject to the terms below, you may use, copy, modify, improve and distribute
+the Software and modified versions, in source or binary form, free of charge
+and solely for noncommercial purposes.
+
+2. Commercial use prohibited
+
+Commercial use means use intended to obtain a direct or indirect commercial
+advantage or monetary compensation. This license does not permit you to:
+
+- sell, rent or charge for access to the Software or any modified version;
+- include any part of the Software, modified or unmodified, in a paid
+  product or service;
+- use the Software internally within a company for commercial purposes; or
+- otherwise use the Software or a modified version for commercial purposes.
+
+3. Redistribution
+
+You may distribute the Software or modified versions only free of charge
+and under this same Noncommercial License 1.0. Include the copyright notice
+and the full text of this license with every copy you distribute.
+
+4. Other rights
+
+All rights not expressly granted are reserved. Third-party materials
+identified as separately licensed remain subject to their own terms.
+
+5. Disclaimer
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY
+APPLICABLE LAW, THE AUTHORS AND COPYRIGHT HOLDERS SHALL NOT BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH
+THE SOFTWARE OR ITS USE.
