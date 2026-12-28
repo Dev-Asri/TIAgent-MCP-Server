@@ -1,6 +1,6 @@
 # TIAgent MCP Server — Universal AI Multi-Agent & Siemens TIA Portal Openness Bridge
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Noncommercial 1.0](https://img.shields.io/badge/License-Noncommercial%201.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-brightgreen.svg)]()
 [![.NET](https://img.shields.io/badge/.NET%20Framework-4.8-purple.svg)]()
 [![TIA Portal](https://img.shields.io/badge/Siemens%20TIA%20Portal-V14%20SP1%20--%20V21-orange.svg)]()
@@ -317,5 +317,10 @@ Restart Cursor or VS Code, and your AI assistant will immediately recognize `tia
 
 ## 📄 License / Lisans
 
-This project is licensed under the [MIT License](LICENSE) — see the LICENSE file for details.  
+**[Noncommercial License 1.0](LICENSE)**
+
+Ticari olmayan amaçlarla ücretsiz kullanabilir, kaynak kodunu değiştirebilir ve geliştirebilirsiniz. Orijinal veya değiştirilmiş sürümleri yalnızca ücretsiz olarak, aynı lisansla ve telif bildirimi ile lisans metnini ekleyerek dağıtabilirsiniz. Her iki sürümün de satışı, ücretli ürün veya hizmetlere dahil edilmesi ve şirket içi ticari kullanım dahil tüm ticari kullanımlar yasaktır.
+
+Free noncommercial use and modification are permitted. Redistribution must be free of charge under the same license and include the copyright notice and license text. Commercial use is prohibited, including sales of original or modified versions, inclusion in paid products or services, and internal commercial use by companies.
+
 *Siemens, SIMATIC, TIA Portal, S7-1200, S7-1500, SINAMICS, and Openness are trademarks or registered trademarks of Siemens AG.*
